@@ -1,0 +1,18 @@
+{
+  "name": "सनातन ग्रंथालय — आरोही ग्रंथ-पुस्तकालय",
+  "short_name": "सनातन ग्रंथालय",
+  "description": "वेद, उपनिषद, महाभारत, रामायण, पुराण और दर्शन — ३,२१,६२८ श्लोक, पूर्णतः ऑफ़लाइन।",
+  "lang": "hi",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f7f2e8",
+  "theme_color": "#8a5a1e",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
